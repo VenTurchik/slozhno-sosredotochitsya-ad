@@ -1,4 +1,44 @@
 /*
-  Переменные для вашего проекта
-  и их переопределение под различные устройства
+  Переменные для проекта и их переопределение под различные устройства.
 */
+
+:root {
+  color-scheme: dark;
+  --font-family: "IBM Plex mono", monospace;
+  --font-size: 18px;
+  --display-size: clamp(7.25rem, 7.0115rem + 1.0178vw, 7.5rem);
+  --page-padding: 10px;
+  --content-padding: 40px;
+  --section-gap: 50px;
+  --card-gap: 20px;
+  --gallery-gap: 10px;
+  --viewport-min-height: 668px;
+
+  --page-background: #000028;
+  --page-image: url("../images/cover-image-dark.png");
+  --text-color: #f1b2ce;
+  --accent-color: #ff0070;
+  --section-title-color: var(--accent-color);
+  --decorated-text-color: var(--page-background);
+  --display-color: #db00ff;
+  --footer-shadow-color: var(--accent-color);
+  --controls-color: var(--accent-color);
+  --controls-hover-color: rgb(255 0 112 / 40%);
+  --rec-display: flex;
+}
+
+@media (width >= 768px) {
+  :root {
+    --display-size: clamp(7.5rem, 0.5625rem + 14.4531vw, 9.8125rem);
+    --page-padding: 20px;
+    --content-padding: 60px;
+    --section-gap: 80px;
+    --gallery-gap: 20px;
+  }
+}
+
+@media (width >= 1024px) {
+  :root {
+    --footer-shadow-color: #ff0070;
+  }
+}
